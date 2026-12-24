@@ -3,13 +3,13 @@
     <channel>
         <title>TermFlow</title>
         <item>
-            <title>2.0.0-alpha.24</title>
-            <pubDate>Wed, 23 Dec 2026 11:38:41 -0600</pubDate>
+            <title>2.0.0-alpha.25</title>
+            <pubDate>Wed, 23 Dec 2026 22:57:46 -0600</pubDate>
             <sparkle:channel>alpha</sparkle:channel>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>2.0.0-alpha.24</sparkle:shortVersionString>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>2.0.0-alpha.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/jrioscloud/termflow-releases/releases/download/v2.0.0-alpha.24/Bashboard-2.0.0-alpha.24.dmg" length="4726609" type="application/octet-stream" sparkle:edSignature="hghN9wVfPS+njHyoV9oxQ09Uaj12HbKGTlXtJJfAX413HQZGEid/TOPdNPpNIP3DFWvBUugP+M1DgRs/EXqGDw=="/>
+            <enclosure url="https://github.com/jrioscloud/termflow-releases/releases/download/v2.0.0-alpha.25/Bashboard-2.0.0-alpha.25.dmg" length="4756733" type="application/octet-stream" sparkle:edSignature="GuhRAp2jjHikfl9t5zNDoNFFdogE1jveCBFXdWLfk4EjRwJBjBYt0U+W1FkUNEOsSXi4AWvogWM6MO2vtmyxBw=="/>
         </item>
     </channel>
 </rss>
